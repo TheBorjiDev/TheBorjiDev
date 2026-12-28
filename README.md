@@ -11,24 +11,38 @@ I’m a developer passionate about building, creating, and turning ideas into re
 
 ### Frontend Development
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,bootstrap,tailwind,materialui,vite,redux," />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,vite,bootstrap,tailwind,materialui" />
 </p>
 
 ### Backend Development
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi," />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
 </p>
 
 ### Databases
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,redis,prisma,postgres," />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,postgres" />
 </p>
 
-### Tools & Technologies
+### ORM & Caching
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,postman,npm,nginx,figma,docker" />
+  <img src="https://skillicons.dev/icons?i=prisma,redis" />
 </p>
 
+### DevOps & Infrastructure
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,nginx" />
+</p>
+
+### Tools & Development Environment
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,npm" />
+</p>
+
+### Design
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=figma" />
+</p>
 
 ---
 
