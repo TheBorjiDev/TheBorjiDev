@@ -11,22 +11,22 @@ I’m a developer passionate about building, creating, and turning ideas into re
 
 ### Frontend Development
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,next,bootstrap,tailwind,materialui" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,bootstrap,tailwind,materialui,vite,redux," />
 </p>
 
 ### Backend Development
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi," />
 </p>
 
 ### Databases
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,redis,prisma,postgres," />
 </p>
 
 ### Tools & Technologies
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman,npm,nginx,figma,docker" />
 </p>
 
 
