@@ -19,6 +19,12 @@ I’m a developer passionate about building, creating, and turning ideas into re
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
 </p>
 
+### API & Communication
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=graphql" />
+  <img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge&logo=fastapi&logoColor=white" />
+</p>
+
 ### Databases
 <p align="left">
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,postgres" />
