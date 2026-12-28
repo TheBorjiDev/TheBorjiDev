@@ -1,6 +1,6 @@
 # Hi, I'm Mehdi Borji 👋
 
-### Full-Stack Developer
+### Full-Stack Web Developer
 **Code Your Vision.** 🚀
 
 I’m a developer passionate about building, creating, and turning ideas into reality.
@@ -41,7 +41,7 @@ I’m a developer passionate about building, creating, and turning ideas into re
 
 ### Design
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=figma" />
+  <img src="https://skillicons.dev/icons?i=figma,ps" />
 </p>
 
 ---
@@ -55,7 +55,7 @@ I’m a developer passionate about building, creating, and turning ideas into re
 ---
 
 <p align="center">
-  <strong>Code Your Vision.</strong>
+  <strong>Code Your Vision.🚀</strong>
 </p>
 
 <p align="center">
