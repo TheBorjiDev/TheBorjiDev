@@ -11,7 +11,7 @@ I’m a developer passionate about building, creating, and turning ideas into re
 
 ### Frontend Development
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,tailwind,materialui" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,next,bootstrap,tailwind,materialui" />
 </p>
 
 ### Backend Development
@@ -29,17 +29,6 @@ I’m a developer passionate about building, creating, and turning ideas into re
   <img src="https://skillicons.dev/icons?i=git,github" />
 </p>
 
----
-
-## 🌱 Currently Exploring
-
-- Next.js
-- Redux Toolkit
-- UI/UX Design & Figma
-- GraphQL
-- NestJS & Fastify
-- Progressive Web Apps (PWA)
-- Software Design Patterns
 
 ---
 
